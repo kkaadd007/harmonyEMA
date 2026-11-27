@@ -1,0 +1,20 @@
+{
+  "package": "harmonyEMA",
+  "version": "0.3.0.9002",
+  "matches_server_archive_byte_for_byte": true,
+  "archive_sha256": "23bd97b2be20dfa687e2ebc7a3728cbe91e0d0aef0b155c26a9c370c7f590a67",
+  "extracted_source_files_verified": 50,
+  "R_CMD_check": {
+    "errors": 0,
+    "warnings": 0,
+    "notes": 1,
+    "note": "Optional Seurat and SingleCellExperiment unavailable"
+  },
+  "matrix_example_executed": true,
+  "example_cells": 300,
+  "example_pcs": 20,
+  "matrix_example_actual_outer": 5,
+  "matrix_example_actual_inner_epochs": 17,
+  "Seurat_example": "syntax checked; optional interface not executed in validation environment",
+  "algorithm_or_parameter_changes_for_packaging": false
+}

@@ -1,0 +1,4 @@
+citHeader("Please cite Harmony and the e-means source recorded in NOTICE.md; identify this derivative by package version.")
+bibentry(bibtype = "Manual", title = "harmonyEMA: Emeans加速harmony算法系统",
+ author = person("Fengkai", "Liu"), year = "2026",
+ note = "R package version 0.2.0; unofficial GPL-3 Harmony derivative")

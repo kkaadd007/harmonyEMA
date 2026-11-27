@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 1,
+    "actual_outer": 6,
+    "native_stop_satisfied": true,
+    "all_recorded_prefix_panels_exactly_equal_old_version": true,
+    "prefix_objective_and_epoch_histories_exactly_equal": true,
+    "stopped_at_first_satisfied_objective_condition": true,
+    "full_embedding_sha256": "3ad06df3da9b199ffcc31c680eadbfdb1bbd3082c1eb75b3ae306b7d9304d784",
+    "independent_timing_repeat_full_embedding_exactly_equal": true
+  },
+  {
+    "seed": 2,
+    "actual_outer": 6,
+    "native_stop_satisfied": true,
+    "all_recorded_prefix_panels_exactly_equal_old_version": true,
+    "prefix_objective_and_epoch_histories_exactly_equal": true,
+    "stopped_at_first_satisfied_objective_condition": true,
+    "full_embedding_sha256": "deea5744a9a16eb7296711b79e060209b63ff896b94c8c18e262c159c749f0c1",
+    "independent_timing_repeat_full_embedding_exactly_equal": true
+  },
+  {
+    "seed": 3,
+    "actual_outer": 6,
+    "native_stop_satisfied": true,
+    "all_recorded_prefix_panels_exactly_equal_old_version": true,
+    "prefix_objective_and_epoch_histories_exactly_equal": true,
+    "stopped_at_first_satisfied_objective_condition": true,
+    "full_embedding_sha256": "0c4dd2a723f74ee645b917d31068703c47e07e27ee5f8971f33304e10063a5c4",
+    "independent_timing_repeat_full_embedding_exactly_equal": true
+  }
+]

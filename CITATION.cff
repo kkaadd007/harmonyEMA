@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the exact package version and repository tag, and acknowledge the upstream Harmony and e-means methods described in docs/PROVENANCE.md."
+type: software
+title: "harmonyEMA: an experimental Harmony derivative with e-means initialization and soft EMA updates"
+authors:
+  - family-names: Liu
+    given-names: Fengkai
+    email: kkaadd007@outlook.com
+version: 0.3.0.9002
+license: GPL-3.0-only
+abstract: "Research preview of an R package for single-cell embedding integration. Upstream authors and contributors are retained in package/DESCRIPTION. Complete large-scale benchmarking is ongoing."

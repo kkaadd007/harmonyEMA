@@ -1,0 +1,16 @@
+{
+  "software_name": "Emeans加速harmony算法系统",
+  "package": "harmonyEMA",
+  "version": "0.3.0.9002",
+  "maintainer": "刘丰恺 / Fengkai Liu",
+  "maintainer_email": "kkaadd007@outlook.com",
+  "license": "GPL-3",
+  "archive": "harmonyEMA_0.3.0.9002.tar.gz",
+  "sha256": "23bd97b2be20dfa687e2ebc7a3728cbe91e0d0aef0b155c26a9c370c7f590a67",
+  "bytes": 258925,
+  "exact_match_to_server_bundle": true,
+  "server_bundle": "onek500k_direct_3seeds_v0302_switch.zip",
+  "server_bundle_sha256": "2070ef919d4d835927b1265feca669d58fe267b423faad165503fabe88ad43a9",
+  "numerical_source_changed_for_this_release": false,
+  "release_scope": "Freeze and document the exact server package; no algorithm or parameter changes."
+}

@@ -1,0 +1,55 @@
+Package: harmonyEMA
+Title: Harmony Integration with E-Means Initialization and Soft EMA
+        Updates
+Version: 0.3.0.9002
+Authors@R: c(
+    person("Fengkai", "Liu", email = "kkaadd007@outlook.com",
+        role = c("aut", "cre"), comment = "Derivative development; Chinese name: 刘丰恺"),
+    person("Nikolaos", "Patikas", email = "nik.patik@gmail.com",
+        role = c("aut", "ctb"), comment = c(ORCID = "0000-0002-3978-0134")),
+    person("Hongcheng", "Yao", email = "hongchengyaonk@gmail.com",
+        role = c("aut", "ctb"), comment = c(ORCID = "0000-0002-0743-4835")),
+    person("Ilya", "Korsunsky", email = "ilya.korsunsky@gmail.com",
+        role = c("aut"), comment = c(ORCID = "0000-0003-4848-3948")),
+    person("Martin", "Hemberg", email = "mhemberg@bwh.harvard.edu",
+        role = c("aut"), comment = c(ORCID = "0000-0001-8895-5239")),   
+    person("Nghia", "Millard", email = "nmillard@g.harvard.edu",
+        role = "aut", comment = c(ORCID = "0000-0002-0518-7674")),
+    person("Jean", "Fan", email = "jeanfan@fas.harvard.edu",
+        role = c("aut", "ctb"), comment = c(ORCID = "0000-0002-0212-5451")),
+    person("Kamil", "Slowikowski", email = "kslowikowski@gmail.com",
+        role = c("aut", "ctb"), comment = c(ORCID = "0000-0002-2843-6370")),
+    person("Miles", "Smith",
+        role = c("ctb")),
+    person("Soumya", "Raychaudhuri",
+        role = c("aut"), comment = c(ORCID = "0000-0002-1901-8265"))
+    )
+Description: Integrates single-cell embeddings using a Harmony-derived
+    regression engine with e-means initialization and optional batch-aware
+    soft exponential moving average updates. This experimental candidate adds
+    coordinate-aware state transport, bounded continuous annealing, guarded
+    cluster recovery and inner early stopping. Matrix, Seurat and
+    SingleCellExperiment interfaces are retained.
+License: GPL-3
+Encoding: UTF-8
+Depends: R(>= 4.2.0), Rcpp
+LazyData: true
+LazyDataCompression: gzip
+LinkingTo: Rcpp, RcppArmadillo, RcppProgress
+Imports: dplyr, cowplot, ggplot2, Matrix, methods, tibble, rlang,
+        RhpcBLASctl
+Suggests: SingleCellExperiment, Seurat (>= 4.1.1)
+SystemRequirements: C++17
+NeedsCompilation: yes
+Packaged: 2026-11-27 15:15:33 UTC; agent
+Author: Fengkai Liu [aut, cre] (Derivative development; Chinese name: 刘丰恺),
+  Nikolaos Patikas [aut, ctb] (<https://orcid.org/0000-0002-3978-0134>),
+  Hongcheng Yao [aut, ctb] (<https://orcid.org/0000-0002-0743-4835>),
+  Ilya Korsunsky [aut] (<https://orcid.org/0000-0003-4848-3948>),
+  Martin Hemberg [aut] (<https://orcid.org/0000-0001-8895-5239>),
+  Nghia Millard [aut] (<https://orcid.org/0000-0002-0518-7674>),
+  Jean Fan [aut, ctb] (<https://orcid.org/0000-0002-0212-5451>),
+  Kamil Slowikowski [aut, ctb] (<https://orcid.org/0000-0002-2843-6370>),
+  Miles Smith [ctb],
+  Soumya Raychaudhuri [aut] (<https://orcid.org/0000-0002-1901-8265>)
+Maintainer: Fengkai Liu <kkaadd007@outlook.com>

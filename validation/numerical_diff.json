@@ -1,0 +1,20 @@
+{
+  "version_before": "0.3.0.9001",
+  "version_after": "0.3.0.9002",
+  "unchanged_numerical_source_files": [
+    "timer.cpp",
+    "harmony.h",
+    "utils.h",
+    "harmonyEMA_types.h",
+    "timer.h",
+    "utils.cpp",
+    "emeans.cpp",
+    "learning_rate.cpp",
+    "emeans.h",
+    "RcppExports.cpp",
+    "harmony_emeans.cpp",
+    "types.h"
+  ],
+  "only_numerical_change": "Remove full-EMA embedding-displacement outer override; use the existing Harmony objective branch. No memory, update, schedule, initialization, revival, finalization or inner-stop changes.",
+  "new_archive_sha256": "23bd97b2be20dfa687e2ebc7a3728cbe91e0d0aef0b155c26a9c370c7f590a67"
+}
