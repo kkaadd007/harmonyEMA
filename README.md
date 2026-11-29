@@ -4,9 +4,7 @@
 
 An experimental Harmony derivative for integrating single-cell embeddings with e-means initialization and soft exponential moving average updates.
 
-This repository is a software preview. Large-scale benchmarking is ongoing. A complete benchmark collection and manuscript are planned; no general speed, memory, or quality superiority is claimed by this preview.
 
-这是 **研究预览版**：可以先公开软件，等待剩余实验完成后再加入完整结果、图表和论文链接。
 
 ## What is included
 
@@ -124,7 +122,3 @@ Method sources:
 - [e-means: outperforming k-means (in one-tenth the epochs)](https://arxiv.org/abs/2611.09501), Bessa et al., 2026. The [official e-means implementation documentation](https://github.com/facebookresearch/faiss/tree/main/contrib/e_means) identifies the method and its citation.
 
 Maintainer recorded in the frozen package: **Fengkai Liu / 刘丰恺**, <kkaadd007@outlook.com>.
-
-## 发布安排
-
-当前可以先发布此研究预览版；实验全部完成后，新增原始逐种子结果、质量与耗时/内存图、复现说明，并为论文引用冻结新的 Git 标签。不要把未完成的规模写成已验证结果，也不要用同一个标签替换不同算法实现。软著材料和私人身份信息不应上传到这个公开仓库。
