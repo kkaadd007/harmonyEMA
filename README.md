@@ -1,15 +1,33 @@
 # harmonyEMA
 
-An R package for batch correction of single-cell embeddings using
-e-means initialization and soft EMA updates.
+**Research preview · frozen R package 0.3.0.9002 · GPL-3**
 
-Research preview: **0.3.0.9002**.
+An experimental Harmony derivative for integrating single-cell embeddings with e-means initialization and soft exponential moving average updates.
+
+## What is included
+
+| Path | Contents |
+| --- | --- |
+| `package/` | Exact, unchanged R package source corresponding to the frozen install archive |
+| `releases/harmonyEMA_0.3.0.9002.tar.gz` | Installable source archive matching the server benchmark package |
+| `examples/` | Runnable matrix example and an optional Seurat template |
+| `docs/` | Current algorithm description, provenance, installation and release notes |
+| `validation/` | Validation records carried forward from the frozen release |
+| `benchmarks/README.md` | Benchmark scope and the plan for adding completed results |
+
+The R package lives in **`package/`**, rather than at repository root, so that the original experimental package remains byte-for-byte intact while current repository documentation is kept separate.
+
+## Requirements
+
+- R >= 4.2.0.
+- A C++17 compiler and the platform's R source-package build tools.
+- R dependencies listed in `package/DESCRIPTION`.
+
+The preview ships source code; it does not bundle R, a compiler, or a preconfigured environment. See [installation](docs/INSTALL.md).
 
 ## Installation
 
-Requires **R >= 4.2** and a **C++17 compiler**.
-Windows users need [Rtools](https://cran.r-project.org/bin/windows/Rtools/)
-matching their R version.
+Install from [GitHub](https://github.com/kkaadd007/harmonyEMA):
 
 ```r
 # Install remotes once
@@ -17,79 +35,80 @@ install.packages("remotes")
 
 # Install harmonyEMA
 remotes::install_github("kkaadd007/harmonyEMA/package")
+
+library(harmonyEMA)
 ```
+
+The R package source is in `package/`, so keep `/package` in the installation
+address. See the [installation guide](docs/INSTALL.md) for local archive
+installation, optional interfaces and build requirements.
 
 ## Quick start
 
-Run the included 300-cell example without downloading external data:
+The bundled 300-cell example was retained from upstream Harmony. No external dataset is required for this example.
 
 ```r
 library(harmonyEMA)
-
 data("cell_lines_small", package = "harmonyEMA")
 
-fit <- integrate_embeddings(
-  embeddings = as.matrix(cell_lines_small$scaled_pcs),
-  meta_data = cell_lines_small$meta_data,
-  vars_use = "dataset",
-  method = "emeans",
-  seed = 1
+pca <- as.matrix(cell_lines_small$scaled_pcs)
+metadata <- cell_lines_small$meta_data
+
+fit <- harmonyEMA::integrate_embeddings(
+    embeddings = pca,
+    meta_data = metadata,
+    vars_use = "dataset",
+    method = "emeans",
+    seed = 1,
+    early_stop = TRUE,
+    ncores = 1
 )
 
-# Corrected embeddings
 corrected_pca <- fit$embeddings
-
-# Iteration history
 fit$history
-
-# Save the result
+fit$epochs
+fit$diagnostics
 saveRDS(fit, "harmonyEMA_result.rds")
 ```
 
-## Use your own data
-
-Provide:
-
-- A numeric embedding matrix with **cells in rows** and **components in columns**.
-- Metadata in the **same cell order** as the embedding matrix.
-- A batch column specified through `vars_use`.
-
-For example:
+Run the complete example from the repository directory:
 
 ```r
-fit <- integrate_embeddings(
-  embeddings = pca_matrix,
-  meta_data = metadata,
-  vars_use = "batch",
-  method = "emeans",
-  seed = 1
-)
+source("examples/matrix_example.R")
 ```
 
-Replace `pca_matrix`, `metadata`, and `"batch"` with your own data
-and batch column name.
+For real data, supply a **cells × components** matrix and metadata in the same cell order. Raw-expression normalization, variable-gene selection and PCA are outside this package. The matrix interface checks explicitly named cells and does not silently reorder metadata.
 
-Expression normalization, variable-gene selection, and PCA should
-be completed before running harmonyEMA.
+## Backends and stopping
 
-## Documentation
+| `method` | Scope |
+| --- | --- |
+| `harmony` | Retained research-fork Harmony backend |
+| `emeans_init` | e-means initialization, followed by the retained clustering backend |
+| `emeans` | e-means initialization and the full candidate soft EMA update path |
 
-- [Installation guide](docs/INSTALL.md)
-- [Algorithm description](docs/algorithm_zh.md)
-- [Validation](docs/VALIDATION.md)
-- [Release notes](docs/RELEASE_NOTES.md)
+The default outer cap is 10 and the inner cap is 4. Actual iteration counts may be smaller. Outer stopping uses the Harmony-compatible signed relative objective improvement rule with default threshold 0.01; an objective increase can also satisfy that rule. This stopping condition is not a guarantee of biological-quality convergence. ARI does not guide optimization or stopping.
 
-## License and attribution
+The `emeans` candidate retains cross-round EMA state, approximate coordinate transport, continuous bounded annealing, guarded recovery and a final assignment refresh. Finalization work must be included when measuring runtime and assignment passes. See [algorithm scope](docs/algorithm_zh.md).
 
-harmonyEMA is an unofficial derivative of
-[Harmony](https://github.com/immunogenomics/harmony),
-incorporating adaptations of the e-means method.
+For a strict comparison against an official Harmony release, install the official **`harmony`** package separately; this package's retained backend is not advertised as a clean official distribution.
 
-Distributed under **GPL-3**.
-See [NOTICE](NOTICE.md) and [LICENSE](LICENSE) for attribution
-and license details.
+## Validation and benchmark status
 
-## Contact
+The archived release check reports **0 ERROR, 0 WARNING, 1 NOTE**. The NOTE concerned unavailable optional Seurat and SingleCellExperiment packages. The matrix example and the package tests were executed in that recorded environment. Optional Seurat/SCE interfaces were not executed there. See [validation scope](docs/VALIDATION.md).
 
-Fengkai Liu / 刘丰恺  
-Email: kkaadd007@outlook.com
+The public preview does not include the incomplete large-scale benchmark collection or unpublished performance figures. Completed results can be added later together with protocols, package hashes, seed-level tables and reproduction code. See [benchmark plan](benchmarks/README.md).
+
+## License, provenance and citation
+
+This is an **unofficial Harmony derivative**, distributed under GPL-3. Upstream authorship, source notices and the bundled example attribution are retained. Harmony and the published e-means method are not claimed as inventions of this project. See [NOTICE](NOTICE.md), [provenance](docs/PROVENANCE.md) and the full [license](LICENSE).
+
+Please identify this software by package version and, after publication, by the GitHub tag or software archive DOI. This is a scholarly citation request, not an additional license restriction. The package's internal citation/notice files contain historical 0.2.0 text retained with the frozen archive; current preview metadata is in the root `CITATION.cff` and `docs/RELEASE_NOTES.md`.
+
+Method sources:
+
+- [Harmony upstream](https://github.com/immunogenomics/harmony).
+- [e-means: outperforming k-means (in one-tenth the epochs)](https://arxiv.org/abs/2611.09501), Bessa et al., 2026. The [official e-means implementation documentation](https://github.com/facebookresearch/faiss/tree/main/contrib/e_means) identifies the method and its citation.
+
+Maintainer recorded in the frozen package: **Fengkai Liu / 刘丰恺**, <kkaadd007@outlook.com>.
+
