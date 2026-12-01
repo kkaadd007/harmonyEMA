@@ -1,0 +1,80 @@
+{
+  "manuscript": {
+    "file": "HarmonyEMA_manuscript.pdf",
+    "sha256": "91b86054abf455ff5205627262d9cb0e6837b724657524e3bcd2ab0dcad7cd58"
+  },
+  "figures": [
+    {
+      "source_figure": "Fig1.tif",
+      "source_sha256": "ac5f0c72b49d4d9bdf1ecb5d31dfe6f9b250ef142536a47327ffc3d66519f2d6",
+      "manuscript_page": 16,
+      "file": "fig1-method-overview.png",
+      "sha256": "17735e43c0cf4180ef79950c8b637417199beccedeef9a878824b62d5962620b",
+      "purpose": "Method overview",
+      "readme_placement": "main",
+      "original_pixels": [
+        4116,
+        2691
+      ],
+      "exported_pixels": [
+        2400,
+        1569
+      ],
+      "conversion": "RGB PNG, proportional resize only; no cropping or scientific-content changes"
+    },
+    {
+      "source_figure": "Fig2.tif",
+      "source_sha256": "efe577457c8de83d8bc4c3bbc2c3bacd560ce21e21f0704bb2edc7e2a1e4ce7c",
+      "manuscript_page": 17,
+      "file": "fig2-integration-time.png",
+      "sha256": "8c3f9bddfa32003c0cffeb1062cfaaa9d63516c7032228e339f34f16bdf8cf79",
+      "purpose": "Integration time across six benchmark settings",
+      "readme_placement": "main",
+      "original_pixels": [
+        4116,
+        3114
+      ],
+      "exported_pixels": [
+        2400,
+        1816
+      ],
+      "conversion": "RGB PNG, proportional resize only; no cropping or scientific-content changes"
+    },
+    {
+      "source_figure": "Fig3.tif",
+      "source_sha256": "55326adfb12faab32e4edd059f99eb63cf6a74f26804b086103958200d71e61e",
+      "manuscript_page": 18,
+      "file": "fig3-integration-quality.png",
+      "sha256": "40be0d4426fb1cd73d3faac219accaa2fe39b32395bde4f0dc01058c54f9b41b",
+      "purpose": "Quality differences across six benchmark settings",
+      "readme_placement": "main",
+      "original_pixels": [
+        4116,
+        2129
+      ],
+      "exported_pixels": [
+        2400,
+        1241
+      ],
+      "conversion": "RGB PNG, proportional resize only; no cropping or scientific-content changes"
+    },
+    {
+      "source_figure": "Fig6.tif",
+      "source_sha256": "8636486966a9f046216abb284e364d04c5969fd85b874558571b1c750fa1a8cd",
+      "manuscript_page": 21,
+      "file": "fig6-tabula-sapiens-umap.png",
+      "sha256": "421fbe13d8c622d968a3f67d23956de8764a04fa75296dd56dbfdad45224c3bc",
+      "purpose": "Multi-tissue UMAP visualization",
+      "readme_placement": "expandable",
+      "original_pixels": [
+        4116,
+        3499
+      ],
+      "exported_pixels": [
+        2400,
+        2040
+      ],
+      "conversion": "RGB PNG, proportional resize only; no cropping or scientific-content changes"
+    }
+  ]
+}
