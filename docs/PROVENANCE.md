@@ -29,6 +29,6 @@ The frozen package contains earlier 0.2.0 descriptions in `NOTICE.md` and `inst/
 
 ## License
 
-The combined software is distributed under the inherited GPL-3 terms. Root `LICENSE` and `COPYING` reproduce the full license, and the package keeps its original `COPYING`. No additional non-commercial-only, no-redistribution or mandatory-paper-citation restriction is introduced.
+The combined software is distributed under the inherited GPL-3 terms. The root `LICENSE` contains the full license for the repository, and `package/COPYING` retains the same full license for distribution with the R package. No additional non-commercial-only, no-redistribution or mandatory-paper-citation restriction is introduced.
 
 Upstream attribution in an R package does not automatically make upstream developers coauthors of a future harmonyEMA manuscript. Paper authorship must reflect actual contributions to that manuscript and research, while upstream methods must be cited.
