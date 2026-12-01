@@ -16,7 +16,7 @@ matching their R version.
 install.packages("remotes")
 
 # Install harmonyEMA
-remotes::install_github("kkaadd007/Fengkai-Liu/package")
+remotes::install_github("kkaadd007/harmonyEMA/package")
 ```
 
 ## Quick start
