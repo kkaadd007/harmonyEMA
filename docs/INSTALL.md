@@ -1,5 +1,24 @@
 # Installation
 
+## Install from GitHub
+
+```r
+# Install remotes once
+install.packages("remotes")
+
+# Install harmonyEMA and its required R package dependencies
+remotes::install_github("kkaadd007/harmonyEMA/package")
+
+library(harmonyEMA)
+```
+
+Repository: <https://github.com/kkaadd007/harmonyEMA>.
+The R package source is in `package/`, so keep `/package` in the installation
+address. Seurat and SingleCellExperiment are optional and should be installed
+separately when using those interfaces.
+
+## Install from a local source archive
+
 Use R >= 4.2 with a C++17 compiler and R source-package build tools. The frozen package lists these non-base dependencies:
 
 ```r
