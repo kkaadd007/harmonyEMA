@@ -96,11 +96,25 @@ The default mode is `"emeans"`. Modes `"emeans_init"` and `"harmony"` provide in
 - [Release notes](docs/RELEASE_NOTES.md)
 - [Provenance](docs/PROVENANCE.md)
 
-## Manuscript and attribution
-
-Fengkai Liu and Xiyuan Cui (2026). *Memory-guided soft clustering for efficient single-cell integration with HarmonyEMA.*
-
-Please identify the package version used in your analysis and acknowledge the upstream Harmony and e-means methods described in [NOTICE](NOTICE.md).
+## Paper
+ This repository contains the code for our preprint:
+ **Memory-guided soft clustering for efficient single-cell integration with HarmonyEMA**
+ > This is a preprint and has not been peer-reviewed.
+ - bioRxiv: https://www.biorxiv.org/content/10.64898/2026.11.29.769963v1
+ - DOI: https://doi.org/10.64898/2026.11.29.769963
+ Citation:
+@article {liu2026.11.29.769963,
+	author = {liu, fengkai and Cui, Xiyuan},
+	title = {Memory-guided soft clustering for efficient single-cell integration with HarmonyEMA},
+	elocation-id = {2026.11.29.769963},
+	year = {2026},
+	doi = {10.64898/2026.11.29.769963},
+	publisher = {Cold Spring Harbor Laboratory},
+	abstract = {Integrating increasingly large single-cell atlases requires efficient optimization while retaining biologically useful structure. We introduce HarmonyEMA, an R/C++ implementation that adapts exponential moving average (EMA) mini-batch updates to Harmony{\textquoteright}s batch-aware soft clustering. The method combines e-means initialization, weighted soft statistics, guarded memory across correction rounds and a final responsibility refresh before mixture-of-experts regression. We analyzed 102 fits spanning large-scale benchmarks, a 24-setting component analysis and a multi-tissue validation. Compared with official Harmony v2.0.5 under matched outer stopping rules and iteration caps, HarmonyEMA reduced mean integration time in all six benchmark settings, with reductions of 17.9-73.6\%. For one million OneK1K cells, mean time decreased from 1,809.8 to 477.9 seconds; for one million Human Lung Cell Atlas cells, it decreased from 2,070.2 to 1,415.3 seconds. Cell-weighted neighborhood purity increased in all six settings. Global clustering agreement showed a dataset-dependent tradeoff: OneK1K adjusted Rand index changed from 0.501 to 0.472, while type silhouette and local purity were similar. In 1,136,218 Tabula Sapiens 2.0 cells, HarmonyEMA satisfied the native stopping rule for all three seeds, compared with two for official Harmony v2.0.5. These results support memory-guided soft clustering as a practical optimization strategy for atlas-scale integration within the Harmony framework.Competing Interest StatementThe authors have declared no competing interest.},
+	URL = {https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.769963},
+	eprint = {https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.769963.full.pdf},
+	journal = {bioRxiv}
+}
 
 ## License
 
